@@ -1,0 +1,508 @@
+Using pre-set license
+Built from '6000.1/staging' branch; Version is '6000.1.6f1 (d64b1a599cad) revision 14043930'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'ru' Physical Memory: 16328 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+Date: 2025-06-10T09:24:26Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.1.6f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker3
+-projectPath
+C:/Users/Kiril/Documents/GitHub/Rise or Ruin
+-logFile
+Logs/AssetImportWorker3.log
+-srvPort
+59207
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Kiril/Documents/GitHub/Rise or Ruin
+C:/Users/Kiril/Documents/GitHub/Rise or Ruin
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [13448]  Target information:
+
+Player connection [13448]  * "[IP] 192.168.3.168 [Port] 0 [Flags] 2 [Guid] 1474283607 [EditorId] 1474283607 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-MP1267A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13448]  * "[IP] 172.17.16.1 [Port] 0 [Flags] 2 [Guid] 1474283607 [EditorId] 1474283607 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-MP1267A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13448]  * "[IP] 26.33.34.108 [Port] 0 [Flags] 2 [Guid] 1474283607 [EditorId] 1474283607 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-MP1267A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13448] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13448] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 5.98 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.1.6f1 (d64b1a599cad)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.1.6f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Kiril/Documents/GitHub/Rise or Ruin/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce RTX 3070 (ID=0x2488)
+    Vendor:          NVIDIA
+    VRAM:            8018 MB
+    App VRAM Budget: 7250 MB
+    Driver:          32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.1.6f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.1.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.1.6f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56352
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.1.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003559 seconds.
+- Loaded All Assemblies, in  0.545 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.482 seconds
+Domain Reload Profiling: 1023ms
+	BeginReloadAssembly (191ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (53ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (213ms)
+		LoadAssemblies (187ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (210ms)
+			TypeCache.Refresh (208ms)
+				TypeCache.ScanAssembly (190ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (483ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (419ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (108ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (78ms)
+			ProcessInitializeOnLoadAttributes (155ms)
+			ProcessInitializeOnLoadMethodAttributes (74ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.943 seconds
+Refreshing native plugins compatible for Editor in 1.04 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.782 seconds
+Domain Reload Profiling: 1718ms
+	BeginReloadAssembly (192ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (651ms)
+		LoadAssemblies (471ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (287ms)
+			TypeCache.Refresh (187ms)
+				TypeCache.ScanAssembly (168ms)
+			BuildScriptInfoCaches (72ms)
+			ResolveRequiredComponents (22ms)
+	FinalizeReload (782ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (578ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (138ms)
+			ProcessInitializeOnLoadAttributes (376ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 216 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6005 unused Assets / (4.0 MB). Loaded Objects now: 6717.
+Memory consumption went from 165.5 MB to 161.4 MB.
+Total: 7.786600 ms (FindLiveObjects: 0.948000 ms CreateObjectMapping: 0.355400 ms MarkObjects: 4.349700 ms  DeleteObjects: 2.131300 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 345819.035510 seconds.
+  path: Assets/Models/OBJ format/box-large.obj
+  artifactKey: Guid(ec06ee5fcf27fad4991d936b957b5c05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/box-large.obj using Guid(ec06ee5fcf27fad4991d936b957b5c05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2eb84915693853352a58535c75d09d81') in 1.1112413 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Models/OBJ format/floor.obj
+  artifactKey: Guid(db2364d5607067c4c92b0b4e8ec3dfb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/floor.obj using Guid(db2364d5607067c4c92b0b4e8ec3dfb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '327852275313d0c6f0664c5729fb5325') in 0.0476729 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Models/OBJ format/conveyor-bars-fence.obj
+  artifactKey: Guid(f248d6a5bceb96247bd00c482b44139f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/conveyor-bars-fence.obj using Guid(f248d6a5bceb96247bd00c482b44139f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2344bc5f1937f1ee6204becd8b0ad5b9') in 0.0453167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Models/OBJ format/door-wide-half.obj
+  artifactKey: Guid(7793d8c287182324aba83fe013b46e71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/door-wide-half.obj using Guid(7793d8c287182324aba83fe013b46e71) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c402bbe75270827ea53f6ae1f3ad9162') in 0.0446611 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Models/OBJ format/structure-window.obj
+  artifactKey: Guid(10616c17cf3e0e04495283e675585fff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/structure-window.obj using Guid(10616c17cf3e0e04495283e675585fff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f23972e9f2be72caf5ea7369ffa710ff') in 0.0424565 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Models/OBJ format/door-wide-open.obj
+  artifactKey: Guid(3f7c929566a00f64c9acce14d2056773) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/door-wide-open.obj using Guid(3f7c929566a00f64c9acce14d2056773) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b819835d2e527cfae852ebaeae597f7') in 0.0429439 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Models/OBJ format/structure-window-wide.obj
+  artifactKey: Guid(4d22223f288ed374cb9a8a7384ef5dfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/structure-window-wide.obj using Guid(4d22223f288ed374cb9a8a7384ef5dfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f7d9bec87c89de017f5e383886263c14') in 0.0432167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Models/OBJ format/structure-high.obj
+  artifactKey: Guid(1a222dd74c72c314bb0cb2a8abf11072) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/structure-high.obj using Guid(1a222dd74c72c314bb0cb2a8abf11072) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6db4c5f35a35e3868e67a96c9fe25ee6') in 0.0411911 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Models/OBJ format/conveyor-bars-high.obj
+  artifactKey: Guid(6b4439d2dc07ce14abe6d6cbb36bab7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/conveyor-bars-high.obj using Guid(6b4439d2dc07ce14abe6d6cbb36bab7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '46d8d1818bcec6202afb655b34d6eecc') in 0.0430348 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/OBJ format/box-small.obj
+  artifactKey: Guid(f85591d94704e0c4d9d4870a46f63ef2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/box-small.obj using Guid(f85591d94704e0c4d9d4870a46f63ef2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b5e746f79c1ca16f3618f8d08bcd409b') in 0.0427634 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Models/OBJ format/cover-stripe-corner.obj
+  artifactKey: Guid(b6b56501d4d6ff14bb0bbee69cef46c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/cover-stripe-corner.obj using Guid(b6b56501d4d6ff14bb0bbee69cef46c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '51d9cb8e3af53508d845959f7a018786') in 0.0427476 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Models/OBJ format/conveyor-long-stripe.obj
+  artifactKey: Guid(5c350845693a7194e93a707794ae6606) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/conveyor-long-stripe.obj using Guid(5c350845693a7194e93a707794ae6606) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ffbd8c6ae31513054f7ff67db3e0d4d9') in 0.0461129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Models/OBJ format/conveyor-long-sides.obj
+  artifactKey: Guid(5a28eab4d69cd2f4ebc56e0285b13801) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/conveyor-long-sides.obj using Guid(5a28eab4d69cd2f4ebc56e0285b13801) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b9ed6944e1d7471d0f811dc00bb667ac') in 0.0435342 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Models/OBJ format/conveyor-bars-stripe-fence.obj
+  artifactKey: Guid(c110a4e50f7abe74ca8b61ccee1f9fbb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/conveyor-bars-stripe-fence.obj using Guid(c110a4e50f7abe74ca8b61ccee1f9fbb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c59317e7a8eacf457866a7c3c30d0c12') in 0.0435036 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Models/OBJ format/cover-stripe-top.obj
+  artifactKey: Guid(3cfe5b58f738c3542909121b8ac30dcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/cover-stripe-top.obj using Guid(3cfe5b58f738c3542909121b8ac30dcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '28a5f00f8bf33cf80737fc7c883bcd2e') in 0.0444139 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Models/OBJ format/robot-arm-b.obj
+  artifactKey: Guid(a4a8aa2a60eda5d4687a6227dc00fd2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/robot-arm-b.obj using Guid(a4a8aa2a60eda5d4687a6227dc00fd2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e87ae21b7a6fc8a493f2c894e528662') in 0.1276945 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 41
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Models/OBJ format/structure-corner-outer.obj
+  artifactKey: Guid(b48bfa6feb046ee43a054b571b0470ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/structure-corner-outer.obj using Guid(b48bfa6feb046ee43a054b571b0470ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6b2ead12212d6b9e9497f183c420836f') in 0.0516288 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Models/OBJ format/structure-medium.obj
+  artifactKey: Guid(a2f2290f4357fa64f96e4c290358edba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/OBJ format/structure-medium.obj using Guid(a2f2290f4357fa64f96e4c290358edba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '38a94788c505cf9869f5ee991338c659') in 0.0467783 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.199951 seconds.
+  path: Assets/Models/FBX format/box-large.fbx
+  artifactKey: Guid(42f1a3f11a3bd214faa537398f30a5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/box-large.fbx using Guid(42f1a3f11a3bd214faa537398f30a5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '89167be52b7a8f633034c35cbdb5a094') in 0.0519961 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Models/FBX format/structure-corner-inner.fbx
+  artifactKey: Guid(5e581858fcb5cf44da2c2e184d4f7c9c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/structure-corner-inner.fbx using Guid(5e581858fcb5cf44da2c2e184d4f7c9c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '04221c6a82296b540e5e2e3426829d5a') in 0.0412851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Models/FBX format/structure-high.fbx
+  artifactKey: Guid(6ae27567286552d409a295fbd37e6eb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/structure-high.fbx using Guid(6ae27567286552d409a295fbd37e6eb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '912fa3850f154f1a9e6d747209c95af5') in 0.0386058 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Models/FBX format/conveyor-stripe-sides.fbx
+  artifactKey: Guid(d6c80f9e8e870294b9781616fc50d91b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/conveyor-stripe-sides.fbx using Guid(d6c80f9e8e870294b9781616fc50d91b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db80633abf331bf168c1e7925699ff18') in 0.0623024 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/FBX format/structure-yellow-tall.fbx
+  artifactKey: Guid(a211821a4d7af41418e8669c18938742) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/structure-yellow-tall.fbx using Guid(a211821a4d7af41418e8669c18938742) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cb1a6d087e432411fd82420721372d64') in 0.0433997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Models/FBX format/cover.fbx
+  artifactKey: Guid(eb16dcaf0db33964e8b3ac2ec9a8a905) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/cover.fbx using Guid(eb16dcaf0db33964e8b3ac2ec9a8a905) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1c5e2566d6dfc4a4c5faaefa5f43844b') in 0.0393506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/FBX format/cover-bar.fbx
+  artifactKey: Guid(0bb8f9c8928c38542910b91bf5790db8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/cover-bar.fbx using Guid(0bb8f9c8928c38542910b91bf5790db8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8f3988a632e8144a381073e34ef8289e') in 0.0426005 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Models/FBX format/box-long.fbx
+  artifactKey: Guid(b7134cd643d473a49a733387d6c18eda) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/box-long.fbx using Guid(b7134cd643d473a49a733387d6c18eda) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9fdd8e5789f56d1dfeac0415d07ef25b') in 0.0378325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Models/FBX format/structure-corner-outer.fbx
+  artifactKey: Guid(1ac06dbc0b500d7438a8f88e49546e2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/structure-corner-outer.fbx using Guid(1ac06dbc0b500d7438a8f88e49546e2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '039b48b2eacd7ab6985d7243b893b369') in 0.0446232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Models/FBX format/structure-tall.fbx
+  artifactKey: Guid(59178ff80dec86a4d8b9e7e08f2d76b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/structure-tall.fbx using Guid(59178ff80dec86a4d8b9e7e08f2d76b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db975842ab0097a2a7b25d9bf8eb4a4d') in 0.0466709 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Models/FBX format/structure-yellow-medium.fbx
+  artifactKey: Guid(cc56f619af1c2134bb450994140c905a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/structure-yellow-medium.fbx using Guid(cc56f619af1c2134bb450994140c905a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2f829e33e226a586ec11ae6c3c1fd8cd') in 0.0473247 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Models/FBX format/door-wide-open.fbx
+  artifactKey: Guid(8a1f9bca0e8826a4d83f7600f85e35ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/door-wide-open.fbx using Guid(8a1f9bca0e8826a4d83f7600f85e35ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '81782bbf5049fa2a23d17aea29c60f01') in 0.041512 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Models/FBX format/cover-hopper.fbx
+  artifactKey: Guid(9c1c6aa03687a154284007fc083c0f14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/cover-hopper.fbx using Guid(9c1c6aa03687a154284007fc083c0f14) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '51fa12354341ec37032339ab30585d15') in 0.0392494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Models/FBX format/structure-doorway.fbx
+  artifactKey: Guid(48b4893242c85cb409ed0e9f834f349f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/structure-doorway.fbx using Guid(48b4893242c85cb409ed0e9f834f349f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47baa02dfc18dd1cf15de8be2b41404b') in 0.0418008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Models/FBX format/box-small.fbx
+  artifactKey: Guid(12b21ddd651f1cb4eb65123422cbd6af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/box-small.fbx using Guid(12b21ddd651f1cb4eb65123422cbd6af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '693c039370ba4617aa3827fc5586c8ac') in 0.0458363 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Models/FBX format/conveyor-bars-high.fbx
+  artifactKey: Guid(5df19c067cfe8254c8276644ffc486d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/conveyor-bars-high.fbx using Guid(5df19c067cfe8254c8276644ffc486d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e20041147376b27fc2b4d94c51e54df4') in 0.0755172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Models/FBX format/door-wide-half.fbx
+  artifactKey: Guid(cc86491efde66d24696b3f7784d306de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/door-wide-half.fbx using Guid(cc86491efde66d24696b3f7784d306de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '40c1be978d3d7c58726da1b334d78c91') in 0.0378236 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Models/FBX format/cover-stripe-bar.fbx
+  artifactKey: Guid(537c6556c569790458c50b368b72db78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/cover-stripe-bar.fbx using Guid(537c6556c569790458c50b368b72db78) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '38e5c9463241bd204b257befcbc27897') in 0.0442464 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Models/FBX format/door-wide-closed.fbx
+  artifactKey: Guid(c505fd1b9077f3046bf9217e6f85f2ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/door-wide-closed.fbx using Guid(c505fd1b9077f3046bf9217e6f85f2ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3fadf3b861b54631d595646809864ca2') in 0.0364534 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Models/FBX format/conveyor-bars-stripe-fence.fbx
+  artifactKey: Guid(0094a875e05b05c46a386ec894d59673) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/conveyor-bars-stripe-fence.fbx using Guid(0094a875e05b05c46a386ec894d59673) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '80e33952d4f0ce93e488b6169b253d25') in 0.083736 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Models/FBX format/top-large.fbx
+  artifactKey: Guid(d98007fe151cba24ab8f89e5e9ecffa1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/FBX format/top-large.fbx using Guid(d98007fe151cba24ab8f89e5e9ecffa1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ba75d752f446de09248a02a941e64bdd') in 0.0363938 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

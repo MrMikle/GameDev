@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6955412-C313-097B-0061-B41AACF41BF6}|Assembly-CSharp.csproj|c:\\users\\kiril\\documents\\github\\rise or ruin\\assets\\scripts\\boxspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6955412-C313-097B-0061-B41AACF41BF6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boxspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6955412-C313-097B-0061-B41AACF41BF6}|Assembly-CSharp.csproj|c:\\users\\kiril\\documents\\github\\rise or ruin\\assets\\scripts\\economy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6955412-C313-097B-0061-B41AACF41BF6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\economy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6955412-C313-097B-0061-B41AACF41BF6}|Assembly-CSharp.csproj|C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\assets\\scripts\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6955412-C313-097B-0061-B41AACF41BF6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BoxSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\Assets\\Scripts\\BoxSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoxSpawner.cs",
+              "ToolTip": "C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\Assets\\Scripts\\BoxSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoxSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T10:54:55.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UI.cs",
+              "DocumentMoniker": "C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\Assets\\Scripts\\UI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI.cs",
+              "ToolTip": "C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\Assets\\Scripts\\UI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:10:36.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Economy.cs",
+              "DocumentMoniker": "C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\Assets\\Scripts\\Economy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Economy.cs",
+              "ToolTip": "C:\\Users\\Kiril\\Documents\\GitHub\\Rise or Ruin\\Assets\\Scripts\\Economy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Economy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T09:10:08.795Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
