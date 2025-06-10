@@ -3,7 +3,7 @@ using UnityEngine;
 public class Economy : MonoBehaviour
 {
     public float money = 100f;
-    public float supply = 10f;
+    public int supply = 10;
     public float demand = 5f;
     public float basePrice = 10f;
 
@@ -18,7 +18,7 @@ public class Economy : MonoBehaviour
         {
             float price = GetPrice();
             money += price;
-            supply -= 1f;
+            supply -= 1;
             demand += 0.5f;
         }
     }
