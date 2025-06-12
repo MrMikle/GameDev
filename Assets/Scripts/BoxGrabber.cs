@@ -10,13 +10,13 @@ public class BoxGrabber : MonoBehaviour
 
     public float maxGrabDistance = 20f;
     public LayerMask boxLayer;
+    public float destroyDelay = 1f;
 
     private PlayerInputActions inputActions;
     private Vector2 cursorPosition;
     private bool isClicking = false;
 
     public BoxSpawnerAdd spawnerAdd;
-    public Economy Economy;
 
     public DropZoneTrigger dropZone;
 
@@ -77,18 +77,29 @@ public class BoxGrabber : MonoBehaviour
 
         if (!isClicking && grabbedBox != null)
         {
+            Rigidbody boxRigidbody = grabbedBox.GetComponent<Rigidbody>();
+
             if (dropZone.boxIsInside)
             {
                 spawnerAdd.SpawnBox();
                 Destroy(grabbedBox);
-                Economy.supply += 1;
             }
             else
             {
-                Destroy(grabbedBox);
+                boxRigidbody.isKinematic = false;
+                StartCoroutine(DestroyBoxWithDelay(grabbedBox, destroyDelay));
             }
 
             grabbedBox = null;
+        }
+    }
+
+    private System.Collections.IEnumerator DestroyBoxWithDelay(GameObject box, float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        if (box != null)
+        {
+            Destroy(box);
         }
     }
 }
