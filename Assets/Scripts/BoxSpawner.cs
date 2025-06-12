@@ -6,12 +6,12 @@ public class BoxSpawner : MonoBehaviour
     public Transform spawnPoint;
     public float spawnInterval = 2f;
 
-    void Start()
+    private void Start()
     {
         InvokeRepeating(nameof(SpawnBox), 1f, spawnInterval);
     }
 
-    void SpawnBox()
+    public void SpawnBox()
     {
         Quaternion rotation = Quaternion.Euler(0, 90, 0);
         GameObject box = Instantiate(boxPrefab, spawnPoint.position, rotation);

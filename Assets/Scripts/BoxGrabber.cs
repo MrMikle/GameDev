@@ -27,6 +27,9 @@ public class BoxGrabber : MonoBehaviour
 
     private void OnEnable()
     {
+        if (inputActions == null)
+            inputActions = new PlayerInputActions();
+
         inputActions.Gameplay.Enable();
 
         inputActions.Gameplay.Position.performed += ctx =>
@@ -40,7 +43,10 @@ public class BoxGrabber : MonoBehaviour
 
     private void OnDisable()
     {
-        inputActions.Gameplay.Disable();
+        if (inputActions != null)
+        {
+            inputActions.Gameplay.Disable();
+        }
     }
 
     private void Start()

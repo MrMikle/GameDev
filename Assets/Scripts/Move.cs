@@ -12,4 +12,14 @@ public class ConveyorBelt : MonoBehaviour
             collision.rigidbody.linearVelocity = direction * speed;
         }
     }
+
+    public float GetSpeed()
+    {
+        return speed;
+    }
+
+    public void SetSpeed(float newSpeed)
+    {
+        speed = newSpeed;
+    }
 }
