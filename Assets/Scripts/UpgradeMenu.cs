@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -10,13 +11,28 @@ public class UpgradeMenu : MonoBehaviour
     public Button closeButton;
     public GameObject blocker;
 
+    public TextMeshProUGUI speedPriceText;
+    public TextMeshProUGUI frequencyPriceText;
+
     public BoxSpawner boxSpawner;
+    public BoxSpawnerAdd boxSpawnerAdd;
 
     public ConveyorBelt mainConveyor;       
     public ConveyorBelt collectionConveyor; 
 
     public Camera mainCamera;  
     public float distanceFromCamera = 2f;
+
+    public Economy economy;
+    public float speedPrice = 100f;
+    public float frequencyPrice = 100f;
+    public int countSpeedUpgrates = 0;
+    public int countFrequencyUpgrates = 0;
+
+    public Button largeBoxButton;
+    private bool largeBoxUnlocked = false;
+
+    public GameObject largeBoxPrefab;
 
     private void Start()
     {
@@ -29,6 +45,12 @@ public class UpgradeMenu : MonoBehaviour
 
         if (mainCamera == null)
             mainCamera = Camera.main;
+
+        speedPriceText.text = $"Speed: {speedPrice.ToString("F2")}$";
+        frequencyPriceText.text = $"Frequency: ${frequencyPrice.ToString("F2")}$";
+
+        largeBoxButton.gameObject.SetActive(false);
+        largeBoxButton.onClick.AddListener(EnableLargeBox);
     }
 
     public void CloseMenu()
@@ -73,20 +95,75 @@ public class UpgradeMenu : MonoBehaviour
 
     void UpgradeSpawn()
     {
-        boxSpawner.spawnInterval = Mathf.Max(0.5f, boxSpawner.spawnInterval - 0.2f);
-        RestartSpawner();
+        if (economy.money >= frequencyPrice && countFrequencyUpgrates < 10)
+        {
+            boxSpawner.spawnInterval = Mathf.Max(0.5f, boxSpawner.spawnInterval - 0.75f);
+            RestartSpawner();
+            economy.money -= frequencyPrice;
+            frequencyPrice *= 1.25f;
+            frequencyPriceText.text = $"Frequency: ${frequencyPrice.ToString("F2")}$";
+            countFrequencyUpgrates++;
+
+            if (countFrequencyUpgrates == 10)
+            {
+                frequencyPriceText.text = $"Frequency: MAX";
+            }
+
+            CheckForLargeBoxUnlock();
+        }
     }
 
     void UpgradeSpeed()
     {
-        float delta = 0.5f;
-        mainConveyor.SetSpeed(mainConveyor.GetSpeed() + delta);
-        collectionConveyor.SetSpeed(collectionConveyor.GetSpeed() + delta);
+        if (economy.money >= speedPrice && countSpeedUpgrates < 5)
+        {
+            float delta = 0.5f;
+            mainConveyor.SetSpeed(mainConveyor.GetSpeed() + delta);
+            collectionConveyor.SetSpeed(collectionConveyor.GetSpeed() + delta);
+            economy.money -= speedPrice;
+            speedPrice *= 1.25f;
+            speedPriceText.text = $"Speed: {speedPrice.ToString("F2")}$";
+            countSpeedUpgrates++;
+
+            if (countSpeedUpgrates == 5)
+            {
+                speedPriceText.text = $"Speed: MAX";
+            }
+
+            CheckForLargeBoxUnlock();
+        }
     }
 
     void RestartSpawner()
     {
         boxSpawner.CancelInvoke(nameof(BoxSpawner.SpawnBox));
         boxSpawner.InvokeRepeating(nameof(BoxSpawner.SpawnBox), 1f, boxSpawner.spawnInterval);
+    }
+
+    void CheckForLargeBoxUnlock()
+    {
+        if (!largeBoxUnlocked && countSpeedUpgrates >= 5 && countFrequencyUpgrates >= 10)
+        {
+            largeBoxUnlocked = true;
+            largeBoxButton.gameObject.SetActive(true);
+            upgradeSpeedButton.gameObject.SetActive(false);
+            upgradeSpawnButton.gameObject.SetActive(false);
+        }
+    }
+
+    void EnableLargeBox()
+    {
+        if (economy.money >= 5000f) 
+        {
+            boxSpawner.boxPrefab = largeBoxPrefab;
+            boxSpawner.rotation = Quaternion.Euler(0, 90, 0);
+            boxSpawnerAdd.boxPrefab = largeBoxPrefab;
+            largeBoxButton.GetComponentInChildren<TextMeshProUGUI>().text = "Large Box: ENABLED (x2 price)";
+            largeBoxButton.interactable = false;
+
+            economy.basePrice *= 2f;
+            economy.money -= 5000f;
+            economy.demand /= 2f;
+        }
     }
 }
