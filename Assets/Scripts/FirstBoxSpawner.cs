@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class BoxSpawner : MonoBehaviour
+public class FirstBoxSpawner : MonoBehaviour
 {
     public GameObject boxPrefab;
     public Transform spawnPoint;

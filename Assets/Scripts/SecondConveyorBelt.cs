@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ConveyorBelt : MonoBehaviour
+public class SecondConveyorBelt : MonoBehaviour
 {
     [SerializeField] private float speed = 5f;
     [SerializeField] private Vector3 direction = Vector3.forward;

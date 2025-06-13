@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class UpgradeMenu : MonoBehaviour
+public class UpgradeMenu2 : MonoBehaviour
 {
     public GameObject menuPanel;
     public Button openMenuButton;
@@ -14,13 +14,14 @@ public class UpgradeMenu : MonoBehaviour
     public TextMeshProUGUI speedPriceText;
     public TextMeshProUGUI frequencyPriceText;
 
-    public BoxSpawner boxSpawner;
-    public BoxSpawnerAdd boxSpawnerAdd;
+    public SecondBoxSpawner boxSpawner;
+    public SecondConveyorBelt mainConveyor;
 
-    public ConveyorBelt mainConveyor;       
-    public ConveyorBelt collectionConveyor; 
+    public GameObject placeholderConveyor; 
+    public GameObject workingConveyorPrefab;
+    public Transform conveyorSpawnPoint;
 
-    public Camera mainCamera;  
+    public Camera mainCamera;
     public float distanceFromCamera = 2f;
 
     public Economy economy;
@@ -31,8 +32,29 @@ public class UpgradeMenu : MonoBehaviour
 
     public Button largeBoxButton;
     private bool largeBoxUnlocked = false;
+    private bool isUnlocked = false;
 
     public GameObject largeBoxPrefab;
+
+    public void UnlockSecondConveyor()
+    {
+        if (isUnlocked) return;
+
+        isUnlocked = true;
+        openMenuButton.interactable = true;
+
+        if (placeholderConveyor != null)
+        {
+            Destroy(placeholderConveyor);
+        }
+
+        GameObject newConveyor = Instantiate(workingConveyorPrefab, conveyorSpawnPoint.position, conveyorSpawnPoint.rotation);
+        mainConveyor = newConveyor.GetComponent<SecondConveyorBelt>();
+
+        boxSpawner.StartSpawning();
+    }
+
+
 
     private void Start()
     {
@@ -42,6 +64,7 @@ public class UpgradeMenu : MonoBehaviour
         upgradeSpeedButton.onClick.AddListener(UpgradeSpeed);
 
         menuPanel.SetActive(false);
+        openMenuButton.interactable = false; 
 
         if (mainCamera == null)
             mainCamera = Camera.main;
@@ -61,16 +84,18 @@ public class UpgradeMenu : MonoBehaviour
 
     void ToggleMenu()
     {
+        if (!isUnlocked) return;
+
         if (!menuPanel.activeSelf)
         {
             PositionPanelInFrontOfCamera();
             menuPanel.SetActive(true);
-            blocker.SetActive(true);  
+            blocker.SetActive(true);
         }
         else
         {
             menuPanel.SetActive(false);
-            blocker.SetActive(false); 
+            blocker.SetActive(false);
         }
     }
 
@@ -89,9 +114,8 @@ public class UpgradeMenu : MonoBehaviour
         float height = 2f * mainCamera.orthographicSize;
         float width = height * mainCamera.aspect;
 
-        blocker.transform.localScale = new Vector3(width, height, 1f); 
+        blocker.transform.localScale = new Vector3(width, height, 1f);
     }
-
 
     void UpgradeSpawn()
     {
@@ -119,7 +143,6 @@ public class UpgradeMenu : MonoBehaviour
         {
             float delta = 0.5f;
             mainConveyor.SetSpeed(mainConveyor.GetSpeed() + delta);
-            collectionConveyor.SetSpeed(collectionConveyor.GetSpeed() + delta);
             economy.money -= speedPrice;
             speedPrice *= 1.25f;
             speedPriceText.text = $"Speed: {speedPrice.ToString("F2")}$";
@@ -136,8 +159,8 @@ public class UpgradeMenu : MonoBehaviour
 
     void RestartSpawner()
     {
-        boxSpawner.CancelInvoke(nameof(BoxSpawner.SpawnBox));
-        boxSpawner.InvokeRepeating(nameof(BoxSpawner.SpawnBox), 1f, boxSpawner.spawnInterval);
+        boxSpawner.CancelInvoke(nameof(SecondBoxSpawner.SpawnBox));
+        boxSpawner.InvokeRepeating(nameof(SecondBoxSpawner.SpawnBox), 1f, boxSpawner.spawnInterval);
     }
 
     void CheckForLargeBoxUnlock()
@@ -153,11 +176,9 @@ public class UpgradeMenu : MonoBehaviour
 
     void EnableLargeBox()
     {
-        if (economy.money >= 5000f) 
+        if (economy.money >= 5000f)
         {
             boxSpawner.boxPrefab = largeBoxPrefab;
-            boxSpawner.rotation = Quaternion.Euler(0, 90, 0);
-            boxSpawnerAdd.boxPrefab = largeBoxPrefab;
             largeBoxButton.GetComponentInChildren<TextMeshProUGUI>().text = "Large Box: ENABLED (x2 price)";
             largeBoxButton.interactable = false;
 
@@ -166,4 +187,6 @@ public class UpgradeMenu : MonoBehaviour
             economy.demand /= 2f;
         }
     }
+
+
 }
